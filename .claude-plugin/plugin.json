@@ -1,0 +1,15 @@
+{
+  "name": "calm",
+  "version": "1.0.0",
+  "description": "An output style that makes Claude Code work quietly, then give one short visual answer.",
+  "author": {
+    "name": "abhilashkusuma52"
+  },
+  "repository": "https://github.com/abhilashkusuma52/calm-output-style",
+  "license": "MIT",
+  "keywords": [
+    "output-style",
+    "concise",
+    "focus"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "calm-output-style",
+  "owner": {
+    "name": "abhilashkusuma52"
+  },
+  "description": "The Calm output style for Claude Code.",
+  "plugins": [
+    {
+      "name": "calm",
+      "source": "./",
+      "description": "An output style that makes Claude Code work quietly, then give one short visual answer."
+    }
+  ]
+}
